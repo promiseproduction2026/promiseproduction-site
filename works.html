@@ -25,17 +25,20 @@ a{color:#1b222c}a:hover{color:#c8372b}
 @media (max-width:960px){.about-cols{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:961px){.about-cols li span{white-space:nowrap}}
 </style>
-<style>.work-link{color:inherit;text-decoration:none;display:block}.work-link img{transition:transform .25s ease,opacity .25s ease}.work-link:hover img{opacity:.88}.work-link .yt{font-size:13px;color:#d0402f;font-weight:700}.work-link:hover strong{text-decoration:underline}</style></head>
+<style>.work-link{color:inherit;text-decoration:none;display:block}.work-link img{transition:transform .25s ease,opacity .25s ease}.work-link:hover img{opacity:.88}.work-link .yt{font-size:13px;color:#d0402f;font-weight:700}.work-link:hover strong{text-decoration:underline}</style><link rel="stylesheet" href="/assets/mobile.css">
+<script src="/assets/mobile.js" defer></script>
+</head>
 <body>
 <div style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #1b222c; background: #f4f3ef; font-size: 16px; line-height: 1.65; letter-spacing: -0.015em">
 
 
-<header style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; letter-spacing: -0.015em; background: #11161d; color: #eef0f2; border-bottom: 1px solid #262e39">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 18px max(24px, env(safe-area-inset-right, 0px)) 18px max(24px, env(safe-area-inset-left, 0px)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<header class="site-hd" style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; letter-spacing: -0.015em; background: #11161d; color: #eef0f2; border-bottom: 1px solid #262e39">
+  <div class="hd-inner" style="max-width: 1200px; margin: 0 auto; padding: 18px max(24px, env(safe-area-inset-right, 0px)) 18px max(24px, env(safe-area-inset-left, 0px)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
     <a href="/" aria-label="프로미스 프로덕션 홈" style="display: flex; align-items: center; text-decoration: none">
       <img src="/assets/logo_white.png" alt="Promise Production" style="display: block; height: 48px; width: auto">
     </a>
-    <nav aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px">
+    <button class="hd-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="hd-nav" aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px">
       
         <a href="/services" style="color: #c9ced5; text-decoration: none; font-weight: 400; padding: 6px 0; border-bottom: 2px solid transparent">서비스</a>
       
@@ -179,5 +182,6 @@ a{color:#1b222c}a:hover{color:#c8372b}
 </div>
 
 </div>
+<nav class="m-cta" aria-label="빠른 문의"><a class="call" href="tel:010-6770-2481">📞 전화하기</a><a class="ask" href="/contact">제작 문의</a></nav>
 </body>
 </html>

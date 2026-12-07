@@ -1,0 +1,28 @@
+/* 모바일 전용 (720px 이하). PC 화면에는 영향 없음 */
+.hd-toggle,.m-cta{display:none}
+@media (max-width:720px){
+  /* 헤더: 햄버거 메뉴 */
+  .site-hd .hd-inner{padding-top:12px!important;padding-bottom:12px!important;flex-wrap:wrap!important;gap:0!important}
+  .site-hd .hd-inner>a img{height:38px!important}
+  .hd-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-right:-10px;padding:10px;background:none;border:0;cursor:pointer}
+  .hd-toggle span{display:block;height:2px;width:24px;background:#eef0f2;border-radius:2px;transition:transform .2s,opacity .2s}
+  .site-hd.open .hd-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .site-hd.open .hd-toggle span:nth-child(2){opacity:0}
+  .site-hd.open .hd-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .site-hd .hd-nav{display:none!important;width:100%;flex-direction:column!important;align-items:stretch!important;gap:0!important;padding:8px 0 6px;font-size:17px!important}
+  .site-hd.open .hd-nav{display:flex!important}
+  .site-hd .hd-nav a{padding:14px 2px!important;border-bottom:1px solid #262e39!important}
+  .site-hd .hd-nav a:last-child{margin-top:14px;text-align:center;border-bottom:0!important;padding:14px!important}
+  /* 섹션 여백 줄이기 */
+  body section[style*="padding-top: 1"]{padding-top:64px!important}
+  body section[style*="padding-bottom: 1"]{padding-bottom:64px!important}
+  body section#top{padding-top:72px!important;padding-bottom:88px!important}
+  /* 공정 흐름: 줄바꿈 정리 */
+  .flow{gap:8px 14px!important;font-size:15px!important}
+  /* 하단 고정 문의 바 */
+  .m-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px max(12px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(17,22,29,.96);border-top:1px solid #262e39;font-family:'Noto Sans KR','Apple SD Gothic Neo',sans-serif}
+  .m-cta a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:48px;border-radius:6px;font-size:16px;font-weight:700;text-decoration:none}
+  .m-cta .call{color:#eef0f2;border:1px solid #3a4452}
+  .m-cta .ask{color:#fff;background:#d0402f}
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+}

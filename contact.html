@@ -25,17 +25,20 @@ a{color:#1b222c}a:hover{color:#c8372b}
 @media (max-width:960px){.about-cols{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:961px){.about-cols li span{white-space:nowrap}}
 </style>
+<link rel="stylesheet" href="/assets/mobile.css">
+<script src="/assets/mobile.js" defer></script>
 </head>
 <body>
 <div style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #1b222c; background: #f4f3ef; font-size: 16px; line-height: 1.65; letter-spacing: -0.015em">
 
 
-<header style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; letter-spacing: -0.015em; background: #11161d; color: #eef0f2; border-bottom: 1px solid #262e39">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 18px max(24px, env(safe-area-inset-right, 0px)) 18px max(24px, env(safe-area-inset-left, 0px)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<header class="site-hd" style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; letter-spacing: -0.015em; background: #11161d; color: #eef0f2; border-bottom: 1px solid #262e39">
+  <div class="hd-inner" style="max-width: 1200px; margin: 0 auto; padding: 18px max(24px, env(safe-area-inset-right, 0px)) 18px max(24px, env(safe-area-inset-left, 0px)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
     <a href="/" aria-label="프로미스 프로덕션 홈" style="display: flex; align-items: center; text-decoration: none">
       <img src="/assets/logo_white.png" alt="Promise Production" style="display: block; height: 48px; width: auto">
     </a>
-    <nav aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px">
+    <button class="hd-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="hd-nav" aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-size: 15px">
       
         <a href="/services" style="color: #c9ced5; text-decoration: none; font-weight: 400; padding: 6px 0; border-bottom: 2px solid transparent">서비스</a>
       
@@ -61,7 +64,7 @@ a{color:#1b222c}a:hover{color:#c8372b}
       <h2 style="margin: 0; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.25; font-family: 'Noto Sans KR', 'IBM Plex Sans KR', sans-serif; font-weight: 800; letter-spacing: -0.03em">어떤 영상이 필요하세요?</h2>
       <p style="margin: 0; color: #4a525e">목적, 분량, 희망 일정만 알려주시면 영업일 2일 안에 항목별 견적을 보내 드립니다.</p>
       <dl style="margin: 8px 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 20px; font-size: 15px">
-        <dt style="color: #8a8f98">전화</dt><dd style="margin: 0">010-6770-2481</dd>
+        <dt style="color: #8a8f98">전화</dt><dd style="margin: 0"><a href="tel:010-6770-2481" style="color:inherit">010-6770-2481</a></dd>
         <dt style="color: #8a8f98">이메일</dt><dd style="margin: 0">promiseproduction26@gmail.com</dd>
         <dt style="color: #8a8f98">주소</dt><dd style="margin: 0">경기도 고양시 덕양구 향동로 194<br>디엠씨아미 지식산업센터 12층 1201-1호</dd>
       </dl>
