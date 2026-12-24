@@ -27,6 +27,7 @@ a{color:#1b222c}a:hover{color:#c8372b}
 </style>
 <link rel="stylesheet" href="/assets/mobile.css">
 <script src="/assets/mobile.js" defer></script>
+<style>@media (max-width:900px){.ai-ov{background:linear-gradient(180deg,rgba(17,22,29,.65) 0%,rgba(17,22,29,.88) 100%)!important}}</style>
 </head>
 <body>
 <div style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #1b222c; background: #f4f3ef; font-size: 16px; line-height: 1.65; letter-spacing: -0.015em">
@@ -59,8 +60,13 @@ a{color:#1b222c}a:hover{color:#c8372b}
   </div>
 </header>
 
-<section style="background:#11161d;color:#eef0f2;padding:96px 0 80px">
-  <div class="wrap" style="display:flex;flex-direction:column;gap:16px">
+<section style="background:#11161d;color:#eef0f2;padding:120px 0 110px;position:relative;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;inset:0">
+    <video src="/assets/hero_ai.mp4" poster="/assets/hero_ai_poster.jpg" autoplay muted loop playsinline preload="auto" style="display:block;width:100%;height:100%;object-fit:cover"></video>
+    <div class="ai-ov" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,22,29,.92) 0%,rgba(17,22,29,.68) 45%,rgba(17,22,29,.2) 100%)"></div>
+    <span style="position:absolute;right:24px;bottom:20px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#dfe4ea;background:rgba(17,22,29,.55);padding:4px 10px;border-radius:3px">AI ANIMATION · 키다리 아빠 MV</span>
+  </div>
+  <div class="wrap" style="display:flex;flex-direction:column;gap:16px;position:relative">
     <span style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.12em;color:#d0402f">AI VIDEO · PROMISE PRODUCTION</span>
     <h1 style="margin:0;font-size:clamp(32px,4.6vw,54px);line-height:1.25;font-weight:800;letter-spacing:-0.03em">사진 몇 장이<br>한 편의 영상이 됩니다.</h1>
     <p style="margin:0;color:#a9b1bc;max-width:620px">AI로 만드는 애니메이션 뮤직비디오, 홍보영상, 추모·기념 영상. 촬영이 어려운 이야기도 AI와 직접 편집으로 완성합니다. 음악과 사운드까지 함께 만듭니다.</p>
